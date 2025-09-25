@@ -8,7 +8,7 @@ import { Book } from '../models/book';
 })
 export class BookService {
   book : Book[] = [];
-  private apiUrl = 'https://localhost:7149/api/books';
+  private apiUrl = 'https://tasktrackerapi20250925151528-brgvfkdcbwb5fuev.canadacentral-01.azurewebsites.net/';
 
   constructor(private http: HttpClient) {}
 
