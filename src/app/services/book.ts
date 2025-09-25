@@ -16,7 +16,16 @@ export class BookService {
     return this.http.get<Book[]>(this.apiUrl);
   }
 
+  getBook(id:number): Observable<Book>{
+    return this.http.get<Book>(`${this.apiUrl}/${id}`);
+  }
+
   addBook(book: Book): Observable<Book> {
     return this.http.post<Book>(this.apiUrl, book);
   }
+  updateBook(id:number, book: Book): Observable<void> {
+    return this.http.put<void>(`${this.apiUrl}/${id}`,book);
+  }
+
+  // deleteBook(id:number): Observable<Book>
 }
