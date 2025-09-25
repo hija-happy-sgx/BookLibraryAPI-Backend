@@ -2,13 +2,14 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Book } from '../models/book';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class BookService {
   book : Book[] = [];
-  private apiUrl = 'https://tasktrackerapi20250925151528-brgvfkdcbwb5fuev.canadacentral-01.azurewebsites.net/';
+  private apiUrl = `${environment.apiUrl}`
 
   constructor(private http: HttpClient) {}
 
